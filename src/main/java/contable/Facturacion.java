@@ -1,7 +1,7 @@
 /*   */ package contable;
 /*   */ public class Facturacion {
 /*   */   public static double calcular(double subtotal, double descuento) {
-/* 4 */     return subtotal - descuento + subtotal * 0.15D;
+/* 4 */     return (subtotal - descuento) + (subtotal - descuento) * 0.15D;
 /*   */   }
 /*   */ }
 

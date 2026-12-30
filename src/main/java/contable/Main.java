@@ -1,8 +1,13 @@
 /*    */ package contable;
-/*    */ import javax.swing.JButton;
-/*    */ import javax.swing.JPanel;
-/*    */ import javax.swing.JTextField;
-/*    */ 
+/*    */ import javax.swing.*;
+import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import java.util.Locale;
+/*    */
+/*    */
+
+/*    */
 /*    */ public class Main extends JFrame implements ActionListener {
 /*  7 */   private final JTextField[] first = new JTextField[5];
 /*  8 */   private final JTextField[] second = new JTextField[5];
